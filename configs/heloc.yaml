@@ -1,0 +1,11 @@
+dataset_name: heloc
+data_path: data/heloc.csv
+
+label:
+  column: RiskPerformance
+  positive_label: Bad
+
+splits_dir: results/splits
+logs_dir: runs/logs/training
+models_dir: results/models
+results_dir: results/tables

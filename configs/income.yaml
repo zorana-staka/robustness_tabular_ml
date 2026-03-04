@@ -1,0 +1,6 @@
+dataset_name: income
+data_path: data/income.csv
+
+label:
+  column: income
+  positive_label: ">50K"

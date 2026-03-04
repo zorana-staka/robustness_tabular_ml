@@ -1,0 +1,22 @@
+============================================================
+Command run at (local): Tue Mar  3 11:28:06 PM UTC 2026
+Command run at (UTC):   Tue Mar  3 11:28:06 PM UTC 2026
+Working directory: /home/zoranas/Documents/Corruption/robustness_tabular_ml
+Project root: /home/zoranas/Documents/Corruption/robustness_tabular_ml
+------------------------------------------------------------
+Command:
+  ./experiments/run_aggregate_metrics_and_plot.sh 
+------------------------------------------------------------
+========================================
+Aggregation + Metrics + Plots
+========================================
+[OK] Wrote seed-aggregated curves with CI: /home/zoranas/Documents/Corruption/robustness_tabular_ml/results/tables/seed_agg_curves.csv
+[OK] Wrote per-seed robustness metrics (severity>0 only): /home/zoranas/Documents/Corruption/robustness_tabular_ml/results/tables/robustness_per_seed.csv
+[OK] Wrote statistical tests: /home/zoranas/Documents/Corruption/robustness_tabular_ml/results/tables/statistical_tests.csv
+[OK] Wrote aggregated robustness metrics: /home/zoranas/Documents/Corruption/robustness_tabular_ml/results/tables/robustness_metrics.csv
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/zoranas/Documents/Corruption/robustness_tabular_ml/src/plotting/plot_fig1_income_robustness.py", line 9, in <module>
+    import matplotlib.pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'

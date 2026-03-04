@@ -1,0 +1,15 @@
+============================================================
+Command run at (local): Tue Mar  3 10:12:17 PM UTC 2026
+Command run at (UTC):   Tue Mar  3 10:12:17 PM UTC 2026
+Working directory: /home/zoranas/Documents/Corruption/robustness_tabular_ml
+Project root: /home/zoranas/Documents/Corruption/robustness_tabular_ml
+------------------------------------------------------------
+Command:
+  ./experiments/run_all_corruptions.sh 
+------------------------------------------------------------
+------------------------------------------------------------
+Exit code: 0
+Finished at (local): Tue Mar  3 10:36:18 PM UTC 2026
+Finished at (UTC):   Tue Mar  3 10:36:18 PM UTC 2026
+Elapsed time: 00:24:01
+============================================================

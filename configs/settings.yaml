@@ -1,0 +1,48 @@
+# =========================================================
+# Global project settings (paths, filenames, conventions)
+# =========================================================
+
+project:
+  name: "tabular-corruption-robustness"
+
+paths:
+  results:
+    root: "results"
+    tables: "results/tables"
+    plots_paper: "results/plots/paper"
+    plots_supplementary: "results/plots/supplementary"
+    models: "results/models"
+    splits: "results/splits"
+    corrupted: "results/corrupted"
+
+  logs:
+    root: "runs/logs"
+
+files:
+  tables:
+    training_results: "training_results.csv"
+    corruption_results: "corruption_evaluation_results.csv"
+    seed_agg_curves: "seed_agg_curves.csv"
+    robustness_metrics: "robustness_metrics.csv"
+    robustness_per_seed: "robustness_per_seed.csv"
+    statistical_tests: "statistical_tests.csv"
+
+experiment:
+  datasets:
+    - configs/income.yaml
+    - configs/heloc.yaml
+    - configs/bank.yaml
+
+  models:
+    - logreg
+    - dt
+    - rf
+    - gb
+    - xgb
+    - lgbm
+    - ftt
+
+  split:
+    test_size: 0.2
+  
+  random_state: 42
